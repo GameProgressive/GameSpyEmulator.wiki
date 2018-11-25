@@ -13,6 +13,7 @@ The games and programs listed here have been tested with RetroSpy.
 | NAS/NASWII | Nintendo Wifi Connection Authentication Server | Not Working | Missing backend conection to GameSpy Server |
 | EA FESL | Electronic Arts FESL Server | Not Working | |
 
+
 ### **Windows**
 | Game | Status | Notes|
 | ------- | :----: | ----- |
@@ -23,6 +24,7 @@ The games and programs listed here have been tested with RetroSpy.
 | Worms Forts: Under Siege | Not Working | Nickname checking isn't supported on GPSP |
 | Need for Speed: Carbon | Not Working | Requires EA FESL server |
 | Command & Conquer: Red Alert 3 | Not Working | Requires EA FESL server |
+| Imperium III: Great battles of Rome | Not Working | RetroSpy emulator doesn't support Master server |
 
 ### **Mac OS**  
 | Game | Status | Notes|
