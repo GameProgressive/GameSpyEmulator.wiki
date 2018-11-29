@@ -24,4 +24,4 @@ This method changes the application executable or, the libraries that will inter
 
 ❌ Cons
 * Not usable by everybody, an example is that a retail Nintendo DS cart can't be patched. (It requires a memory patcher like Action Replay)
-* A patcher would probably require administrator rights, which not all the system could have access.
+* Currently there is no automatic patcher, making this process harder for new comers.
