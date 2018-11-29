@@ -2,6 +2,9 @@ There are two possible ways to allow a comunication between RetroSpy and a game.
 
 You should always go for the second route, since the network configuration won't be touched and any issue with the game regarding the connection will be fixed by a patch or an update of the libraries.
 
+**NOTE:** An official test server is running under this ip: 173.212.223.199.
+The test server is running a DNS server. Currently there is no public domain, means that the only route is DNS Server with No-SSL patches. **The RetroSpy Server could soffer of unexpected reboots or downtimes**, since each new update to the code will be executed on that machine.
+
 ## 1. DNS/Host Server
 This method uses a DNS server, or change the hosts file to point the domain "gamespy.com" or any similar domain used in the game to a newer IP. When the domain will be resolved by the system, it will use the IP specified in the DNS server configuration or the hosts file. 
 
