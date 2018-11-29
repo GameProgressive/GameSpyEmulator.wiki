@@ -5,6 +5,7 @@ You should always go for the second route, since the network configuration won't
 ## 1. DNS/Host Server
 This method uses a DNS server, or change the hosts file to point the domain "gamespy.com" or any similar domain used in the game to a newer IP. When the domain will be resolved by the system, it will use the IP specified in the DNS server configuration or the hosts file. 
 
+
 ✔️ Pros
 * No need to patch the game. This is particulary usefull for devices that can't edit the game file (such as an iPhone or a Nintendo DS), it won't even break any integrity check.
 * Easier to setup.
@@ -16,9 +17,11 @@ This method uses a DNS server, or change the hosts file to point the domain "gam
 ## 2. Game Patching
 This method changes the application executable or, the libraries that will interact with it to point "gamespy.com" or any similar domain to a new domain used by RetroSpy or any self-hosted service.
 
+
 ✔️ Pros
 * SSL/TLS support. Since we're pointing to our own domain, we could validate a certificate in order to grant security. (Note: GameSpy default engine was SSLv3 with MD5+SHA1, today this method is not considered secure as it could be cracked with minium effort in a short period of time)
 * Changing the machine or networking configuration won't affect the connection to the server.
+
 ❌ Cons
 * Not usable by everybody, an example is that a retail Nintendo DS cart can't be patched. (It requires a memory patcher like Action Replay)
 * A patcher would probably require administrator rights, which not all the system could have access.
