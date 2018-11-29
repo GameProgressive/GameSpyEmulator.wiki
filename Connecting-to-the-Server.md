@@ -8,6 +8,7 @@ This method uses a DNS server, or change the hosts file to point the domain "gam
 ✔️ Pros
 * No need to patch the game. This is particulary usefull for devices that can't edit the game file (such as an iPhone or a Nintendo DS), it won't even break any integrity check.
 * Easier to setup.
+
 ❌ Cons
 * No security when the data is exchanged between the client and the server. Since we're pointing to an existing domain, the certificate could not be authenticated, means that there is no SSL/TLS support.
 * Still requires patching the games that uses SSL/TLS in order to point them to non-SSL domain.
@@ -20,3 +21,4 @@ This method changes the application executable or, the libraries that will inter
 * Changing the machine or networking configuration won't affect the connection to the server.
 ❌ Cons
 * Not usable by everybody, an example is that a retail Nintendo DS cart can't be patched. (It requires a memory patcher like Action Replay)
+* A patcher would probably require administrator rights, which not all the system could have access.
