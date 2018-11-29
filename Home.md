@@ -8,6 +8,9 @@ The RetroSpy Server covers the emulator of the servers, hoping to get a stable a
 - EA FESL (ElectronicBackend)
 
 A list of compatible games can be found [here](https://github.com/GameProgressive/GameSpyEmulator/wiki/Compatibility).
+
 A tutorial for setting up the server can be found [here](https://github.com/GameProgressive/GameSpyEmulator/wiki/Setting-up).
+
 [this](https://github.com/GameProgressive/GameSpyEmulator/wiki/Connecting-to-the-Server) page explains how to connect a game to the server (public and self-hosted).
+
 A detailed explanation of the structure of the servers (MasterServer, MDK and the submodules) can be found [here](https://github.com/GameProgressive/MasterServer/wiki).
