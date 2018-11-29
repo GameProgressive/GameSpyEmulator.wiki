@@ -48,5 +48,5 @@ ProbeIP=Public ip or domain of the server
 
 MatchIP=Public ip or domain of the server
 
-
+***
 Congratulations! You have successfully setted up a RetroSpy server, the executable that you need to launch is MasterServer. It will contains all the servers that you have specified in Modules (This example sets them all).
