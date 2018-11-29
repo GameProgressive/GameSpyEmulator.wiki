@@ -17,20 +17,36 @@ Then, drop [this](https://github.com/GameProgressive/RetroSpyServer/blob/master/
 
 ## INI Setup
 [Server]
+
 DefaultIP=The public ip or domain of the server
+
 [Database]
+
 Username=The name of the database user required to login (In the commands before it was retrospy)
+
 Password=Password of the user (In the commands before it was password)
+
 Name=If you're using MariaDB, you have to type the database name. If you're using SQLite, you have to type the name of the SQLite file
+
 Type=MariaDB or SQLite
+
 [Modules]
+
 0=QueryReport2
+
 1=PlayerSpy
+
 2=PlayerSearch
+
 3=NatNeg
+
 4=PeerChat
+
 [NatNeg]
+
 ProbeIP=Public ip or domain of the server
+
 MatchIP=Public ip or domain of the server
+
 
 Congratulations! You have successfully setted up a RetroSpy server, the executable that you need to launch is MasterServer. It will contains all the servers that you have specified in Modules (This example sets them all).
